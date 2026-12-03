@@ -82,14 +82,14 @@ st.markdown("""
 .stApp { background: #172B4D; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: "#00000";
+    background: "#00005";
     color: white; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.2);
 }
 .hero h1 { color: #FFFFFF; font-size: 29px; margin: 0 0 5px 0; }
 .hero p { color: #00000; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
-    background: #00000; border: 1px solid #3D5879; border-radius: 16px;
+    background: #00005; border: 1px solid #3D5879; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
 .small-muted { color: #A9BED5; font-size: 13px; }
