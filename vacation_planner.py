@@ -79,20 +79,20 @@ def set_done(day, index, widget_key):
 # -------------------------------------
 st.markdown("""
 <style>
-.stApp { background: #62493c; }
+.stApp { background: #F4EDE5; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: "#020202";
+    background: "#FFF9F3";
     color: white; padding: 27px 30px; border-radius: 18px;
-    margin-bottom: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    margin-bottom: 22px; box-shadow: 0 8px 24px rgba(73,53,45,.18);
 }
-.hero h1 { color: #FFFFFF; font-size: 29px; margin: 0 0 5px 0; }
-.hero p { color: #00000; margin: 0; letter-spacing: 2px; font-size: 12px; }
+.hero h1 { color: #FFF9F3; font-size: 29px; margin: 0 0 5px 0; }
+.hero p { color: #EAD5C5; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
-    background: #00005; border: 1px solid #3D5879; border-radius: 16px;
+    background: #FFFFFF; border: 1px solid #E5D5C8; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
 }
-.small-muted { color: #A9BED5; font-size: 13px; }
+.small-muted { color: #947D6E; font-size: 13px; }
 div.stButton > button {
     border-radius: 10px; font-weight: 650; min-height: 42px;
 }
