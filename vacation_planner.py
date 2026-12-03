@@ -82,7 +82,7 @@ st.markdown("""
 .stApp { background: #172B4D; }
 .block-container { max-width: 700px; padding-top: 1.5rem; padding-bottom: 3rem; }
 .hero {
-    background: "#243B5A";
+    background: "#00000a";
     color: white; padding: 27px 30px; border-radius: 18px;
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.2);
 }
