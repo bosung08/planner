@@ -87,7 +87,7 @@ st.markdown("""
     margin-bottom: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.2);
 }
 .hero h1 { color: #FFFFFF; font-size: 29px; margin: 0 0 5px 0; }
-.hero p { color: #75C9FF; margin: 0; letter-spacing: 2px; font-size: 12px; }
+.hero p { color: #00000; margin: 0; letter-spacing: 2px; font-size: 12px; }
 .section-card {
     background: #243B5A; border: 1px solid #3D5879; border-radius: 16px;
     padding: 18px 20px; margin: 10px 0;
